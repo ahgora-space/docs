@@ -1,0 +1,9 @@
+node_modules
+dist
+.next
+.turbo
+.cache
+coverage
+build
+*.log
+pnpm-lock.yaml
