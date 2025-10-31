@@ -1,0 +1,10 @@
+{
+  "name": "@ahgora/config",
+  "version": "0.0.0",
+  "private": true,
+  "exports": {
+    "./eslint": "./eslint.js",
+    "./typescript": "./tsconfig.json",
+    "./prettier": "./prettier.json"
+  }
+}
